@@ -1,0 +1,15 @@
+[project]
+name = "voicetranslator"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "librosa>=1.0.1",
+    "sacremoses>=0.2.0",
+    "sentencepiece>=0.2.3",
+    "sounddevice>=0.5.6",
+    "soundfile>=0.14.0",
+    "torch>=2.15.0",
+    "transformers>=5.27.0",
+]
